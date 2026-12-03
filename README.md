@@ -1,7 +1,7 @@
 Hey folks! 
 - I'm Abhijeet Sharma, a SDE working at a tech startup.
 - I build cross-platform mobile applications with React Native and have experience across the full stack.
-- Beyond application development, I enjoy exploring systems programming, game development, AI/ML and other areas of computer science that catch my interest.
+- Beyond application development, I enjoy exploring other areas of computer science that catch my interest.
 
 #### 🛠️ What I Work With
 Typescript · Python · C++ · Go
